@@ -1,0 +1,100 @@
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+body {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body::before {
+    content: "";
+    background-image: url(https://t4.ftcdn.net/jpg/07/24/00/11/360_F_724001193_eKGDuOZwvJoLt2zYHQQuFyyf2kQh7qEP.jpg);
+    background-size: cover;
+    background-position: center;
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.6;
+}
+
+
+main{
+     background-color:rgba(255, 255, 255, 0.5);
+     padding: 25px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: rgb(16, 0, 151);
+}
+
+label, p, span {
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+label, input {
+    display: block;
+}
+
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+input {
+    border-radius: 5px;
+    border-color: rgb(0, 101, 189);
+    padding: 5px;
+}
+
+.btn-primary {
+    background-color: rgb(108, 108, 230);
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 8px;
+    
+}
+.btn-primary:hover {
+    background-color: brown;
+
+}
+.btn-primary:active {
+    background-color: brown;
+}
+
+img {
+    width: 35px;
+    height: 35px;
+    padding: 5px;
+    color: black;
+}
+
+p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
